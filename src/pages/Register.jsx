@@ -226,10 +226,6 @@ const navigate = useNavigate();
               <span>OR</span>
             </div>
 
-            <button type="button" className="btn btn-google w-100 mb-3">
-              <FaGoogle className="me-2" />
-              Continue with Google
-            </button>
 
             <p className="text-center auth-footer">
               Already have an account?{' '}
