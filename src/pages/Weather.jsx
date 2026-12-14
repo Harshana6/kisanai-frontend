@@ -25,17 +25,7 @@ const loadWeather = async () => {
         const data = await getWeather(i18n.language);
 
         setWeather(data);
-        saveActivity({
-
-    type:"weather",
-
-    title:"Weather Forecast Updated",
-
-    location:data.location,
-
-    status:"healthy"
-
-});
+     
 
     }
     catch(err){
